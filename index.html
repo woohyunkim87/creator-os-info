@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator OS — About</title>
+<meta name="description" content="Creator OS is a personal, self-hosted content workflow tool used by one creator to manage their own social media accounts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">Creator OS</a>
+<nav><a href="index.html" aria-current="page">About</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav></div></header>
+<div class="wrap"><main>
+<h1>Creator OS</h1>
+<p class="meta">A personal content workflow tool for one independent creator</p>
+
+<p>Creator OS is private, self-hosted software that runs on its operator's own Windows computer. It helps one creator plan, edit and review
+short-form videos made from their own footage, and it shows how their own published posts perform over time.</p>
+
+<div class="note">Creator OS is not a public service. There is no sign-up, no hosted website application and no other users.
+It connects only to social media accounts owned and managed by the operator.</div>
+
+<h2>What the TikTok integration does</h2>
+<p>Creator OS uses TikTok Login Kit so that the operator can authorize their own TikTok account. It then uses the TikTok Display API
+to read basic account statistics and the list of the operator's own public videos with their public counts. It shows these numbers on a local dashboard so the
+operator can see how each video performs after it is posted.</p>
+<ul>
+<li>Requested scopes: <code>user.info.basic</code>, <code>user.info.profile</code>, <code>user.info.stats</code>, <code>video.list</code>.</li>
+<li>Currently used only to view performance. Creator OS does not upload videos, publish or schedule posts, edit, delete, comment on or message anything on TikTok.</li>
+<li>The app registration includes TikTok's Content Posting API for a possible future posting feature, but it is not used and the posting scope (<code>video.publish</code>) is not requested.
+If posting is ever enabled, it will require a separate authorization by the account holder and this site's policies will be updated first.</li>
+<li>Metrics that TikTok does not provide are shown as "not supported", never as zero or as an estimate.</li>
+</ul>
+
+<h2>What the Instagram integration does</h2>
+<p>For the operator's own Instagram professional account, Creator OS uses Meta's official Instagram APIs to read the account's profile counts,
+the list of its own posts and the insights Meta provides for those posts. It is read only and does not publish content.</p>
+
+<h2>How data is handled</h2>
+<ul>
+<li>Collected data is stored only in a local database on the operator's computer.</li>
+<li>Access tokens are encrypted with Windows Data Protection (DPAPI) for the operator's Windows user account. They are never written to the database, logs or screens.</li>
+<li>Data is not sold, shared or sent to third-party AI services, and it is not used for advertising.</li>
+</ul>
+<p>Details: <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+
+<h2>Contact</h2>
+<p>Woohyun Kim — <a href="mailto:corordngus@hanmail.net">corordngus@hanmail.net</a></p>
+</main></div>
+<footer><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
